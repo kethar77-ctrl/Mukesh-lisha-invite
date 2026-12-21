@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mukesh Kumaran &amp; Lisha Ramya — Wedding Invitation</title>
+  <meta name="description" content="Interactive South Indian temple wedding invitation for Mukesh Kumaran and Lisha Ramya. Thursday, 18 February 2027, 7:00 AM to 9:00 AM at Sri Vels Mahal, Manthithoppu Road, Kovilpatti." />
+  <meta property="og:title" content="Mukesh Kumaran &amp; Lisha Ramya — Wedding Invitation" />
+  <meta property="og:description" content="Together with their families, Mukesh Kumaran and Lisha Ramya invite you to celebrate their sacred union at Sri Vels Mahal, Manthithoppu Road, Kovilpatti on 18 February 2027." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./index.css" />
+</head>
+<body class="gate-locked">
+  <!-- Subtle Top Reading Progress Hairline -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Global Interactive Golden Sparkle & Petal Micro-Burst Layer -->
+  <canvas class="global-sparkle-canvas" id="globalSparkleCanvas" aria-hidden="true"></canvas>
+
+  <!-- Floating Background Score Toggle -->
+  <button
+    type="button"
+    class="audio-toggle"
+    id="audioToggle"
+    aria-label="Play background score"
+    aria-pressed="false"
+  >
+    <svg class="icon-sound-off" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M11 5L6 9H2v6h4l5 4V5z"></path>
+      <line x1="22" y1="9" x2="16" y2="15"></line>
+      <line x1="16" y1="9" x2="22" y2="15"></line>
+    </svg>
+    <svg class="icon-sound-on" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M11 5L6 9H2v6h4l5 4V5z"></path>
+      <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+      <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+    </svg>
+  </button>
+
+  <!-- =========================================================
+       GATE: Intact South Indian Temple Gopuram + Real Doorway Open
+       ========================================================= -->
+  <div
+    class="temple-gate"
+    id="templeGate"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Wedding Invitation Seal"
+  >
+    <div class="gopuram-frame" id="gopuramFrame">
+      <img
+        id="gopuramGateImg"
+        class="gopuram-img"
+        alt="Illustrated South Indian Dravidian temple Gopuram tower rising against a bright morning sky"
+        referrerPolicy="no-referrer"
+      />
+
+      <!-- Real miniature carved wooden double doors locked inside the Gopuram's stone archway -->
+      <div class="arch-doorway" aria-hidden="true">
+        <div class="arch-glow"></div>
+        <div class="arch-leaf arch-leaf-left"></div>
+        <div class="arch-leaf arch-leaf-right"></div>
+      </div>
+
+      <div class="temple-gate-veil" aria-hidden="true"></div>
+    </div>
+
+    <div class="gate-sunbeams" aria-hidden="true"></div>
+
+    <canvas class="ambient-canvas" id="gatePetalsCanvas" aria-hidden="true"></canvas>
+
+    <div class="temple-gate-action">
+      <button
+        type="button"
+        class="wax-seal-btn"
+        id="openSealBtn"
+        aria-label="Tap to open the wedding invitation"
+      >
+        <span class="wax-seal-halo" aria-hidden="true"></span>
+        <span class="wax-seal-burst" aria-hidden="true"></span>
+        <span class="wax-seal-ring" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M24 8c-2 4-5 7-5 11a5 5 0 0 0 10 0c0-4-3-7-5-11z"></path>
+            <path d="M16 26c-4 1-7 4-7 7 3 1 6 0 9-2"></path>
+            <path d="M32 26c4 1 7 4 7 7-3 1-6 0-9-2"></path>
+            <path d="M14 36c3-3 6-4 10-4s7 1 10 4"></path>
+            <line x1="17" y1="40" x2="31" y2="40"></line>
+            <circle cx="24" cy="24" r="2.2" fill="currentColor" stroke="none"></circle>
+          </svg>
+        </span>
+      </button>
+      <p class="gate-hint">Tap to open the invitation</p>
+    </div>
+
+    <div class="temple-gold-flash" aria-hidden="true"></div>
+  </div>
+
+  <!-- =========================================================
+       MAIN SCROLLABLE INVITATION EXPERIENCE
+       ========================================================= -->
+  <main class="invite-main" id="inviteMain">
+    <!-- Continuous Full-Body Falling Petals & Golden Dust Motes -->
+    <canvas class="body-ambient-canvas" id="bodyAmbientCanvas" aria-hidden="true"></canvas>
+
+    <!-- 1. HERO COVER: Bride & Groom Feet Watercolor + Marigold Garlands + Banana Leaves -->
+    <section class="hero-section" id="hero" aria-label="Couple invitation cover">
+      <div class="hero-paper-frame" aria-hidden="true">
+        <img
+          id="heroBgImg"
+          class="hero-art-img"
+          alt=""
+          referrerPolicy="no-referrer"
+        />
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <canvas class="ambient-canvas" id="heroEmbersCanvas" aria-hidden="true"></canvas>
+
+      <div class="hero-mandala-wrap" aria-hidden="true">
+        <img
+          id="mandalaHaloImg"
+          class="hero-mandala"
+          alt=""
+          referrerPolicy="no-referrer"
+        />
+      </div>
+
+      <div class="hero-content">
+        <p class="eyebrow">Together with families</p>
+
+        <h1 class="hero-names">
+          <span class="hero-name-line">Mukesh Kumaran</span>
+          <span class="hero-amp" aria-label="and">&amp;</span>
+          <span class="hero-name-line">Lisha Ramya</span>
+        </h1>
+
+        <p class="hero-tagline">Two hearts, one beautiful journey.</p>
+
+        <div class="hero-date-rule" aria-label="Wedding date: 18 February 2027, 7:00 AM to 9:00 AM">
+          <span class="rule-line" aria-hidden="true"></span>
+          <span class="hero-date-text">18 &middot; Feb &middot; 2027</span>
+          <span class="rule-line" aria-hidden="true"></span>
+        </div>
+        <p class="hero-time-venue">7:00 AM &ndash; 9:00 AM &middot; Sri Vels Mahal</p>
+
+        <div class="hero-actions">
+          <button type="button" class="gold-outline-btn" id="calendarBtn">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+              <line x1="16" y1="2" x2="16" y2="6"></line>
+              <line x1="8" y1="2" x2="8" y2="6"></line>
+              <line x1="3" y1="10" x2="21" y2="10"></line>
+            </svg>
+            <span>Add to Calendar</span>
+          </button>
+        </div>
+
+        <a href="#countdown" class="scroll-cue" id="scrollCue">
+          <span>Scroll to explore</span>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- 2. PARCHMENT MANDAPAM: Countdown + Family & Blessings (Teak Pillar + Brass Lamp) -->
+    <div class="teal-band mandapam-pillar-band">
+      <img
+        id="tealBgImg"
+        class="section-bg-img pillar-bg-img"
+        alt=""
+        aria-hidden="true"
+        referrerPolicy="no-referrer"
+      />
+      <div class="teal-scrim pillar-scrim" aria-hidden="true"></div>
+      <div class="lamp-flame-glow" aria-hidden="true"></div>
+
+      <!-- 2A. Interactive Scratch-Off Countdown -->
+      <section class="countdown-section" id="countdown" aria-labelledby="countdownTitle">
+        <canvas class="confetti-canvas" id="confettiCanvas" aria-hidden="true"></canvas>
+
+        <div class="section-inner">
+          <p class="eyebrow eyebrow-gold">Subha Muhurtham</p>
+          <h2 class="script-heading" id="countdownTitle">The Auspicious Countdown</h2>
+          <p class="section-subtitle">
+            Under the divine canopy of stars, we count down the moments leading to a beautiful lifetime together.
+          </p>
+
+          <div class="ornate-divider" aria-hidden="true">
+            <span class="ornate-line"></span>
+            <svg viewBox="0 0 36 16" width="32" height="14" fill="none" stroke="currentColor" stroke-width="1.2">
+              <path d="M18 1C15 5 11 7 7 8c4 1 8 3 11 7 3-4 7-6 11-7-4-1-8-3-11-7z"></path>
+              <circle cx="18" cy="8" r="1.4" fill="currentColor" stroke="none"></circle>
+            </svg>
+            <span class="ornate-line"></span>
+          </div>
+
+          <p class="scratch-hint" id="scratchHint">Gently scratch the golden seals to reveal the time</p>
+
+          <div class="seals-grid" role="group" aria-label="Scratch-off wedding countdown medallions">
+            <div class="seal-slot">
+              <div class="seal-disc" data-unit="days">
+                <div class="seal-reveal">
+                  <span class="seal-value" id="cdDays">000</span>
+                  <span class="seal-label">Days</span>
+                </div>
+                <canvas
+                  class="seal-canvas"
+                  id="scratchDays"
+                  tabindex="0"
+                  role="button"
+                  aria-label="Scratch or press Enter to reveal remaining days"
+                ></canvas>
+              </div>
+            </div>
+
+            <div class="seal-slot">
+              <div class="seal-disc" data-unit="hours">
+                <div class="seal-reveal">
+                  <span class="seal-value" id="cdHours">00</span>
+                  <span class="seal-label">Hours</span>
+                </div>
+                <canvas
+                  class="seal-canvas"
+                  id="scratchHours"
+                  tabindex="0"
+                  role="button"
+                  aria-label="Scratch or press Enter to reveal remaining hours"
+                ></canvas>
+              </div>
+            </div>
+
+            <div class="seal-slot">
+              <div class="seal-disc" data-unit="minutes">
+                <div class="seal-reveal">
+                  <span class="seal-value" id="cdMinutes">00</span>
+                  <span class="seal-label">Minutes</span>
+                </div>
+                <canvas
+                  class="seal-canvas"
+                  id="scratchMinutes"
+                  tabindex="0"
+                  role="button"
+                  aria-label="Scratch or press Enter to reveal remaining minutes"
+                ></canvas>
+              </div>
+            </div>
+
+            <div class="seal-slot">
+              <div class="seal-disc" data-unit="seconds">
+                <div class="seal-reveal">
+                  <span class="seal-value" id="cdSeconds">00</span>
+                  <span class="seal-label">Seconds</span>
+                </div>
+                <canvas
+                  class="seal-canvas"
+                  id="scratchSeconds"
+                  tabindex="0"
+                  role="button"
+                  aria-label="Scratch or press Enter to reveal remaining seconds"
+                ></canvas>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" class="text-link-btn" id="revealAllBtn">Reveal all seals</button>
+        </div>
+      </section>
+
+      <!-- 2B. Family & Blessings -->
+      <section class="family-section" id="family" aria-labelledby="familyTitle">
+        <div class="section-inner">
+          <p class="eyebrow eyebrow-gold">Mangala Shubham</p>
+          <h2 class="script-heading" id="familyTitle">Family &amp; Blessings</h2>
+
+          <div class="ornate-divider" aria-hidden="true">
+            <span class="ornate-line"></span>
+            <svg viewBox="0 0 36 16" width="32" height="14" fill="none" stroke="currentColor" stroke-width="1.2">
+              <path d="M18 1C15 5 11 7 7 8c4 1 8 3 11 7 3-4 7-6 11-7-4-1-8-3-11-7z"></path>
+              <circle cx="18" cy="8" r="1.4" fill="currentColor" stroke="none"></circle>
+            </svg>
+            <span class="ornate-line"></span>
+          </div>
+
+          <p class="family-prelude">With the divine blessings of our ancestors</p>
+
+          <div class="parents-grid">
+            <div class="parent-column">
+              <h3 class="parent-names">Groom&rsquo;s Family</h3>
+              <p class="parent-role">Parents of the Groom</p>
+              <p class="parent-note">
+                Having nurtured Mukesh Kumaran with timeless values, warmth, and grace, we joyfully seek your blessings as he steps into a sacred new chapter.
+              </p>
+            </div>
+
+            <div class="parents-sep" aria-hidden="true">
+              <span class="sep-diamond"></span>
+            </div>
+
+            <div class="parent-column">
+              <h3 class="parent-names">Bride&rsquo;s Family</h3>
+              <p class="parent-role">Parents of the Bride</p>
+              <p class="parent-note">
+                Having raised Lisha Ramya with kindness, strength, and devotion, we lovingly welcome you to bless her union into a bright lifetime together.
+              </p>
+            </div>
+          </div>
+
+          <div class="invite-proclamation">
+            <p class="proclamation-lead">
+              cordially request the honour of your esteemed presence to celebrate the auspicious wedding of their beloved children
+            </p>
+            <p class="proclamation-couple">
+              <span>Mukesh Kumaran</span>
+              <span class="proc-amp">&amp;</span>
+              <span>Lisha Ramya</span>
+            </p>
+            <p class="proclamation-meta">Sri Vels Mahal, Manthithoppu Road, Kovilpatti &middot; 18 February 2027</p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- 2C. AERIAL GOLDEN MANDAPAM VENUE SHOWCASE -->
+    <section class="venue-showcase" id="venue" aria-labelledby="venueShowcaseTitle">
+      <div class="section-inner venue-showcase-head">
+        <p class="eyebrow eyebrow-gold">Our Venue</p>
+        <h2 class="script-heading" id="venueShowcaseTitle">Sri Vels Mahal</h2>
+        <p class="section-subtitle">Manthithoppu Road, Kovilpatti &middot; Thursday, 18 February 2027 &middot; 7:00 AM &ndash; 9:00 AM</p>
+        <div class="venue-map-action">
+          <a
+            class="gold-outline-btn"
+            href="https://maps.app.goo.gl/3hSN4kEzvgJ6au1y5"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span>Open in Google Maps</span>
+          </a>
+        </div>
+      </div>
+      <div class="venue-panorama-wrap">
+        <img
+          id="aerialMandapamImg"
+          class="venue-panorama-img"
+          alt="Golden-hour watercolor painting of Sri Vels Mahal wedding courtyard surrounded by palms and glowing lamps"
+          referrerPolicy="no-referrer"
+        />
+        <div class="venue-sunbeam-sweep" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- 3. PARCHMENT FINALE: Heartfelt Note + Clasped Hands Watercolor & Closing Mantra -->
+    <div class="teal-band teal-band-closing">
+      <div class="golden-wash-edges" aria-hidden="true"></div>
+
+      <!-- Personal Heartfelt Invitation Note -->
+      <section class="heartfelt-section" id="presence" aria-labelledby="heartfeltTitle">
+        <div class="section-inner heartfelt-inner">
+          <p class="eyebrow eyebrow-gold">From Our Hearts</p>
+          <h2 class="script-heading" id="heartfeltTitle">Your Presence Means Everything</h2>
+
+          <div class="ornate-divider" aria-hidden="true">
+            <span class="ornate-line"></span>
+            <svg viewBox="0 0 36 16" width="32" height="14" fill="none" stroke="currentColor" stroke-width="1.2">
+              <path d="M18 1C15 5 11 7 7 8c4 1 8 3 11 7 3-4 7-6 11-7-4-1-8-3-11-7z"></path>
+              <circle cx="18" cy="8" r="1.4" fill="currentColor" stroke="none"></circle>
+            </svg>
+            <span class="ornate-line"></span>
+          </div>
+
+          <p class="heartfelt-body">
+            Our celebration would truly be incomplete without you. Your love, laughter, and blessings are what make this auspicious day unforgettable. As we take our sacred vows and begin this new chapter together, having you by our side means the world to us. Please grace our wedding with your warm presence and bless <strong>Mukesh Kumaran</strong> and <strong>Lisha Ramya</strong> as we step into a lifetime of love and togetherness.
+          </p>
+        </div>
+      </section>
+
+      <!-- Clasped Hands Watercolor Finale & Closing Mantra -->
+      <section class="closing-hands-finale" aria-label="Closing blessing">
+        <div class="closing-hands-art-wrap">
+          <div class="closing-hands-glow" aria-hidden="true"></div>
+          <img
+            id="closingHandsImg"
+            class="closing-hands-img"
+            alt="Ink-and-watercolor illustration of the groom in a cream gold-trimmed sleeve and gold watch gently holding the bride's henna-adorned hand with teal, pink, and pearl bangles against a soft golden-hour wash"
+            referrerPolicy="no-referrer"
+          />
+          <div class="closing-hands-fade" aria-hidden="true"></div>
+        </div>
+        <footer class="closing-footer">
+          <div class="ornate-divider footer-divider" aria-hidden="true">
+            <span class="ornate-line"></span>
+            <svg viewBox="0 0 36 16" width="32" height="14" fill="none" stroke="currentColor" stroke-width="1.2">
+              <path d="M18 1C15 5 11 7 7 8c4 1 8 3 11 7 3-4 7-6 11-7-4-1-8-3-11-7z"></path>
+              <circle cx="18" cy="8" r="1.4" fill="currentColor" stroke="none"></circle>
+            </svg>
+            <span class="ornate-line"></span>
+          </div>
+
+          <p class="mantra-text">Loka Samastha Sukhino Bhavanthu</p>
+          <p class="footer-note">Thank you for being a part of our sacred union.</p>
+
+          <button type="button" class="text-link-btn footer-replay-btn" id="replayGateBtn">
+            Replay temple entrance
+          </button>
+        </footer>
+      </section>
+    </div>
+  </main>
+
+  <!-- Add to Calendar Modal (Direct Google Calendar links for 17 Feb & 18 Feb) -->
+  <div class="modal-backdrop" id="calendarModal" role="dialog" aria-modal="true" aria-labelledby="calendarModalTitle" hidden>
+    <div class="modal-card calendar-modal-card">
+      <button type="button" class="modal-close" id="calendarCloseBtn" aria-label="Close calendar options">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <p class="eyebrow eyebrow-gold">Save the Date</p>
+      <h3 class="modal-title" id="calendarModalTitle">Add Reminders</h3>
+      <p class="modal-note calendar-modal-subtitle">
+        Tap below to open Google Calendar directly—no file download needed.
+      </p>
+
+      <div class="calendar-options">
+        <a
+          class="calendar-option-btn"
+          href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Reminder%3A%20Mukesh%20Kumaran%20%26%20Lisha%20Ramya%20Wedding%20Tomorrow&amp;dates=20270217T123000Z%2F20270217T143000Z&amp;location=Sri%20Vels%20Mahal%2C%20Manthithoppu%20Road%2C%20Kovilpatti&amp;details=Friendly%20reminder%3A%20Mukesh%20Kumaran%20%26%20Lisha%20Ramya%20wedding%20Muhurtham%20is%20tomorrow%20(18%20Feb%202027%2C%207%3A00%20AM%20-%209%3A00%20AM)%20at%20Sri%20Vels%20Mahal%2C%20Manthithoppu%20Road%2C%20Kovilpatti.%20Map%3A%20https%3A%2F%2Fmaps.app.goo.gl%2F3hSN4kEzvgJ6au1y5"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span class="calendar-option-meta">
+            <span class="calendar-option-date">Wed, 17 Feb 2027 &middot; 6:00 PM</span>
+            <span class="calendar-option-label">Wedding Eve Reminder</span>
+          </span>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+            <polyline points="15 3 21 3 21 9"></polyline>
+            <line x1="10" y1="14" x2="21" y2="3"></line>
+          </svg>
+        </a>
+
+        <a
+          class="calendar-option-btn is-primary"
+          href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Mukesh%20Kumaran%20%26%20Lisha%20Ramya%20%E2%80%94%20Wedding%20Muhurtham&amp;dates=20270218T013000Z%2F20270218T033000Z&amp;location=Sri%20Vels%20Mahal%2C%20Manthithoppu%20Road%2C%20Kovilpatti&amp;details=Sacred%20wedding%20celebration%20of%20Mukesh%20Kumaran%20%26%20Lisha%20Ramya%20(7%3A00%20AM%20-%209%3A00%20AM%20IST)%20at%20Sri%20Vels%20Mahal%2C%20Manthithoppu%20Road%2C%20Kovilpatti.%20Map%3A%20https%3A%2F%2Fmaps.app.goo.gl%2F3hSN4kEzvgJ6au1y5"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span class="calendar-option-meta">
+            <span class="calendar-option-date">Thu, 18 Feb 2027 &middot; 7:00 AM &ndash; 9:00 AM</span>
+            <span class="calendar-option-label">Wedding Muhurtham</span>
+          </span>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+            <polyline points="15 3 21 3 21 9"></polyline>
+            <line x1="10" y1="14" x2="21" y2="3"></line>
+          </svg>
+        </a>
+      </div>
+
+      <button type="button" class="text-link-btn calendar-ics-link" id="downloadIcsBtn">
+        Download .ics file (Apple / Outlook)
+      </button>
+    </div>
+  </div>
+
+  <!-- Quiet Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="./src/main.ts"></script>
+</body>
+</html>
